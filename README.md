@@ -36,3 +36,13 @@ São Paulo contributed the highest revenue.
 Q2 recorded the highest sales.
 Order delays peaked during March.
 Revenue showed continuous growth from 2016 to 2018.
+
+## Note
+
+The original Power BI (.pbix) file exceeds GitHub's file size limit and is therefore not included in this repository.
+This repository contains:
+- Dashboard screenshots
+- Project report
+- Business insights
+- Documentation
+The Power BI file can be shared upon request.
